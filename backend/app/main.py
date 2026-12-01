@@ -32,6 +32,7 @@ app = FastAPI(
 # CORS CONFIGURATION
 # ============================================================
 
+
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
@@ -39,12 +40,13 @@ app.add_middleware(
         "http://127.0.0.1:5173",
         "http://localhost:4173",
         "http://127.0.0.1:4173",
-        "https://code-scope-2fgrprz5u-jayant087s-projects.vercel.app",
+        "https://code-scope-ai-gules.vercel.app",
     ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
 
 
 # ============================================================
